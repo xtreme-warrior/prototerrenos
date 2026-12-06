@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Acceso · Umbral</title>
+<meta name="robots" content="noindex">
+<script>document.documentElement.dataset.theme = localStorage.getItem('umbral.theme') || 'dark';</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&display=swap">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/panel.css">
+</head>
+<body>
+<div class="login">
+  <aside class="login-art">
+    <img src="assets/brand/hero-desktop.jpg" alt="" onerror="this.remove()">
+    <div id="brand"></div>
+    <div>
+      <h1 class="display">Gestiona cada espacio como una experiencia.</h1>
+      <p style="opacity:.75;margin-top:12px;max-width:40ch">Panel para administradores y asesores comerciales.</p>
+    </div>
+    <small style="opacity:.6">Prototipo · autenticación simulada en el navegador</small>
+  </aside>
+  <main class="login-form">
+    <form class="login-card" id="f" novalidate>
+      <div><span class="eyebrow" style="color:var(--accent)">Acceso privado</span><h2 class="display">Iniciar sesión</h2></div>
+      <label class="field"><span>Usuario</span><input class="input" name="u" autocomplete="username" required></label>
+      <label class="field"><span>Contraseña</span><input class="input" name="p" type="password" autocomplete="current-password" required></label>
+      <p class="err" id="err" role="alert"></p>
+      <button class="btn btn-primary">Entrar</button>
+      <a href="index.html" class="muted" style="font-size:.85rem;text-align:center">← Volver al sitio</a>
+      <div class="demo-creds">
+        <b>Usuarios de demostración</b>
+        <button type="button" data-u="admin" data-p="admin123"><span>Administrador</span><code>admin / admin123</code></button>
+        <button type="button" data-u="asesor1" data-p="asesor123"><span>Asesora · Lucía</span><code>asesor1 / asesor123</code></button>
+        <button type="button" data-u="asesor2" data-p="asesor123"><span>Asesor · Diego</span><code>asesor2 / asesor123</code></button>
+      </div>
+    </form>
+  </main>
+</div>
+<script type="module">
+import * as store from './js/store.js';
+import * as auth from './js/auth.js';
+import { render, $, qs } from './js/dom.js';
+import { brandTpl } from './js/ui.js';
+
+render($('#brand'), brandTpl());
+await store.load();
+const me = auth.current();
+if (me) location.replace(auth.homeFor(me));
+const f = $('#f');
+f.addEventListener('click', e => { const b = e.target.closest('[data-u]'); if (b) { f.u.value = b.dataset.u; f.p.value = b.dataset.p; f.requestSubmit(); } });
+f.addEventListener('submit', e => {
+  e.preventDefault();
+  try {
+    const u = auth.login(f.u.value, f.p.value);
+    const next = qs('next');
+    location.href = next && next === auth.homeFor(u) ? next : auth.homeFor(u);
+  } catch (err) { $('#err').textContent = err.message; }
+});
+</script>
+</body>
+</html>

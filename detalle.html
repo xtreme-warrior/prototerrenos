@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Detalle · Umbral</title>
+<meta name="theme-color" content="#0b0b0d">
+<script>document.documentElement.dataset.theme = (function(){var t=new URLSearchParams(location.search).get('theme');if(/^(dark|glass|andino|editorial)$/.test(t||''))localStorage.setItem('umbral.theme',t);return localStorage.getItem('umbral.theme')||'dark';})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/client.css">
+<link rel="stylesheet" href="css/detail.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48' fill='none' stroke='%23c9a96e' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M8 30a16 16 0 1 1 32 0M14 30V21l10-7 10 7v9M21 38V28h6v10M6 38h36'/%3E%3C/svg%3E">
+</head>
+<body>
+<header id="hdr"></header>
+<main class="detail container" id="app">
+  <div class="skeleton" style="height:60vh;border-radius:14px;margin-top:40px"></div>
+</main>
+<footer class="site-footer" id="ftr"></footer>
+<script type="module" src="js/detail.js"></script>
+</body>
+</html>

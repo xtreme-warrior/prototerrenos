@@ -1,0 +1,8 @@
+# No se publican
+venv/
+img/
+_legacy/
+assets/_originales/
+*.rar
+.DS_Store
+Thumbs.db

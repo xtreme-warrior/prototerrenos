@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Umbral · Propiedades y espacios con recorridos 360°</title>
+<meta name="description" content="Terrenos, departamentos, locales, cocheras y más en venta, alquiler y anticresis, con fotos 360°, tomas de dron y recorridos virtuales.">
+<meta property="og:title" content="Umbral · Propiedades y espacios">
+<meta property="og:image" content="assets/brand/og-share.jpg">
+<meta name="theme-color" content="#0b0b0d">
+<script>
+(function () {
+  var d = document.documentElement;
+  d.dataset.theme = (function(){var t=new URLSearchParams(location.search).get('theme');if(/^(dark|glass|andino|editorial)$/.test(t||''))localStorage.setItem('umbral.theme',t);return localStorage.getItem('umbral.theme')||'dark';})();
+  if (!/[?&]nointro/.test(location.search) && !sessionStorage.getItem('umbral.intro') &&!matchMedia('(prefers-reduced-motion: reduce)').matches) d.classList.add('intro-on');
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap">
+<link rel="preload" as="image" href="assets/brand/hero-desktop.jpg" media="(min-width: 701px)">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/client.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48' fill='none' stroke='%23c9a96e' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M8 30a16 16 0 1 1 32 0M14 30V21l10-7 10 7v9M21 38V28h6v10M6 38h36'/%3E%3C/svg%3E">
+</head>
+<body>
+
+<div id="intro" aria-hidden="true" title="Clic para saltar">
+  <div class="curtain c1"></div><div class="curtain c2"></div><div class="intro-line"></div>
+  <div class="intro-logo">
+    <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path class="lm-arc" d="M8 30a16 16 0 1 1 32 0"/><path class="lm-roof" d="M14 30V21l10-7 10 7v9"/><path class="lm-door" d="M21 38V28h6v10M6 38h36"/></svg>
+    <span>Umbral</span>
+  </div>
+</div>
+<script>
+(function () {
+  var d = document.documentElement;
+  if (!d.classList.contains('intro-on')) return;
+  sessionStorage.setItem('umbral.intro', '1');
+  var done = function () { d.classList.add('intro-done'); };
+  setTimeout(done, 1950);
+  document.getElementById('intro').addEventListener('click', done);
+  addEventListener('keydown', done, { once: true });
+})();
+</script>
+
+<header id="hdr"></header>
+
+<main>
+  <section class="hero">
+    <picture class="hero-media">
+      <source media="(max-width: 700px)" srcset="assets/brand/hero-mobile.jpg">
+      <img src="assets/brand/hero-desktop.jpg" alt="" fetchpriority="high" onerror="this.parentNode.classList.add('missing')">
+    </picture>
+    <svg class="hero-deco" viewBox="0 0 1440 400" preserveAspectRatio="none" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true">
+      <path d="M0 330 180 210l90 60 160-150 140 120 110-70 170 140 120-90 160 110 140-80 170 90"/>
+      <path d="M0 370 220 270l120 50 190-120 160 110 150-60 180 110 160-70 260 80" opacity=".5"/>
+    </svg>
+    <div class="container hero-content hero-anim">
+      <span class="eyebrow">Colección 2026</span>
+      <h1 class="display">Espacios que <em>elevan</em> tu siguiente paso</h1>
+      <p class="lead">Terrenos, departamentos, locales y más en venta, alquiler y anticresis. Recórrelos en 360°, desde el aire y desde adentro, antes de visitarlos.</p>
+      <form class="search-panel" id="heroSearch" style="--d:.1s">
+        <div class="ops" role="radiogroup" aria-label="Operación">
+          <button type="button" data-op="" class="on">Todas</button><button type="button" data-op="venta">Venta</button><button type="button" data-op="alquiler">Alquiler</button><button type="button" data-op="anticresis">Anticresis</button>
+        </div>
+        <input class="input" name="q" placeholder="Distrito, palabra clave…" aria-label="Buscar">
+        <select class="input" name="type" aria-label="Tipo"></select>
+        <select class="input" name="city" aria-label="Ciudad"></select>
+        <button class="btn btn-primary">Buscar</button>
+      </form>
+      <div class="stats" id="stats" style="--d:.2s"></div>
+    </div>
+  </section>
+
+  <section class="section container" id="recorridos">
+    <div class="section-head">
+      <div><span class="eyebrow">Experiencia inmersiva</span><h2 class="display">Recorre antes de visitar</h2></div>
+      <p class="muted" style="max-width:46ch">Navega punto por punto sobre el plano o el catastro, con tomas 360° desde tierra y con dron.</p>
+    </div>
+    <div class="tours first" id="tours"></div>
+  </section>
+
+  <section class="section container" id="explorar">
+    <div class="section-head">
+      <div><span class="eyebrow">Catálogo</span><h2 class="display">Explora todos los espacios</h2></div>
+    </div>
+    <div class="filterbar" id="filters"></div>
+    <p class="result-count" id="count" aria-live="polite"></p>
+    <div class="grid first" id="list"></div>
+    <div id="mapView" hidden></div>
+  </section>
+</main>
+
+<footer class="site-footer" id="ftr"></footer>
+<script type="module" src="js/client.js"></script>
+</body>
+</html>

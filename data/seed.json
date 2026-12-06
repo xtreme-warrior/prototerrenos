@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "users": [
+    { "id": "u-admin", "name": "Administrador", "username": "admin", "password": "admin123", "role": "admin", "whatsapp": "51900000000", "active": true },
+    { "id": "u-asesor1", "name": "Lucía Quispe", "username": "asesor1", "password": "asesor123", "role": "asesor", "whatsapp": "51911111111", "active": true },
+    { "id": "u-asesor2", "name": "Diego Mamani", "username": "asesor2", "password": "asesor123", "role": "asesor", "whatsapp": "51922222222", "active": true }
+  ],
+  "tours": [
+    {
+      "id": "t-valle",
+      "name": "Recorrido Lote Valle Sagrado",
+      "map": {
+        "image": "assets/items/valle-sagrado/catastro.png",
+        "imageLabel": "Catastro",
+        "aspect": 1.5,
+        "perimeter": [[0.3, 0.2], [0.7, 0.2], [0.7, 0.8], [0.3, 0.8]],
+        "features": [
+          { "kind": "road", "points": [[0.05, 0.86], [0.95, 0.86]] },
+          { "kind": "water", "points": [[0.05, 0.13], [0.3, 0.16], [0.5, 0.12], [0.7, 0.15], [0.95, 0.11]] },
+          { "kind": "trees", "points": [[0.74, 0.25], [0.74, 0.37], [0.74, 0.49], [0.74, 0.61], [0.74, 0.73]] }
+        ]
+      },
+      "start": "d1",
+      "points": [
+        { "id": "d1", "name": "Vista aérea 60 m", "kind": "drone", "altitude": 60, "src": "assets/items/valle-sagrado/360-d1-dron-60m.jpg", "x": 0.53, "y": 0.47, "northOffset": 0, "links": ["d2", "p2"] },
+        { "id": "d2", "name": "Vista aérea acceso", "kind": "drone", "altitude": 25, "src": "assets/items/valle-sagrado/360-d2-dron-25m.jpg", "x": 0.5, "y": 0.88, "northOffset": 0, "links": ["d1", "p1"] },
+        { "id": "p1", "name": "Ingreso", "kind": "ground", "src": "assets/items/valle-sagrado/360-p1-entrada.jpg", "x": 0.5, "y": 0.76, "northOffset": 0, "links": ["p2", "p4", "d2"] },
+        { "id": "p2", "name": "Centro del lote", "kind": "ground", "src": "assets/items/valle-sagrado/360-p2-centro.jpg", "x": 0.5, "y": 0.5, "northOffset": 0, "links": ["p1", "p3", "p4", "d1"] },
+        { "id": "p3", "name": "Riachuelo", "kind": "ground", "src": "assets/items/valle-sagrado/360-p3-riachuelo.jpg", "x": 0.66, "y": 0.25, "northOffset": 0, "links": ["p2"] },
+        { "id": "p4", "name": "Lindero oeste", "kind": "ground", "src": "assets/items/valle-sagrado/360-p4-oeste.jpg", "x": 0.33, "y": 0.5, "northOffset": 0, "links": ["p1", "p2"] }
+      ]
+    },
+    {
+      "id": "t-mirador",
+      "name": "Recorrido Departamento Mirador",
+      "map": {
+        "image": "assets/items/depa-mirador/plano.png",
+        "imageLabel": "Plano",
+        "aspect": 1.5,
+        "perimeter": [[0.14, 0.12], [0.88, 0.12], [0.88, 0.88], [0.14, 0.88], [0.14, 0.7], [0.06, 0.7], [0.06, 0.32], [0.14, 0.32]],
+        "features": [
+          { "kind": "wall", "points": [[0.14, 0.5], [0.36, 0.5]] },
+          { "kind": "wall", "points": [[0.6, 0.12], [0.6, 0.88]] },
+          { "kind": "wall", "points": [[0.6, 0.5], [0.88, 0.5]] },
+          { "kind": "wall", "points": [[0.36, 0.12], [0.36, 0.4]] },
+          { "kind": "wall", "points": [[0.76, 0.12], [0.76, 0.5]] },
+          { "kind": "wall", "points": [[0.74, 0.5], [0.74, 0.88]] }
+        ]
+      },
+      "start": "hall",
+      "points": [
+        { "id": "hall", "name": "Hall", "kind": "interior", "src": "assets/items/depa-mirador/360-p1-hall.jpg", "x": 0.48, "y": 0.8, "northOffset": 0, "links": ["sala", "cocina", "dormitorio"] },
+        { "id": "sala", "name": "Sala", "kind": "interior", "src": "assets/items/depa-mirador/360-p2-sala.jpg", "x": 0.26, "y": 0.68, "northOffset": 0, "links": ["hall", "comedor", "balcon"] },
+        { "id": "comedor", "name": "Comedor", "kind": "interior", "src": "assets/items/depa-mirador/360-p3-comedor.jpg", "x": 0.24, "y": 0.3, "northOffset": 0, "links": ["sala", "cocina"] },
+        { "id": "cocina", "name": "Cocina", "kind": "interior", "src": "assets/items/depa-mirador/360-p4-cocina.jpg", "x": 0.48, "y": 0.26, "northOffset": 0, "links": ["comedor", "hall"] },
+        { "id": "balcon", "name": "Balcón", "kind": "interior", "src": "assets/items/depa-mirador/360-p5-balcon.jpg", "x": 0.1, "y": 0.51, "northOffset": 0, "links": ["sala"] },
+        { "id": "dormitorio", "name": "Dormitorio principal", "kind": "interior", "src": "assets/items/depa-mirador/360-p6-dormitorio.jpg", "x": 0.68, "y": 0.3, "northOffset": 0, "links": ["hall", "bano"] },
+        { "id": "bano", "name": "Baño principal", "kind": "interior", "src": "assets/items/depa-mirador/360-p7-bano.jpg", "x": 0.82, "y": 0.3, "northOffset": 0, "links": ["dormitorio"] }
+      ]
+    }
+  ],
+  "items": [
+    { "id": 1, "title": "Lote Valle Sagrado", "type": "terreno", "assetKey": "terreno-campestre", "op": "venta", "city": "Cusco", "district": "Urubamba", "lat": -13.3049, "lng": -72.1157, "price": 185000, "currency": "USD", "area": 2500, "state": "preventa", "featured": true, "advisorId": "u-asesor1", "active": true, "createdAt": "2026-11-28",
+      "description": "Terreno plano de 2 500 m² en pleno Valle Sagrado de los Incas, con vista abierta a los nevados. Acceso por camino afirmado, riachuelo natural en el lindero norte e hilera de eucaliptos al este. Ideal para casa de campo, hospedaje boutique o proyecto agroturístico.",
+      "features": ["Agua de riego", "Luz a 50 m", "Título en registros públicos", "Vista a nevados", "Riachuelo natural"],
+      "media": { "cover": "assets/items/valle-sagrado/cover.jpg",
+        "gallery": [{ "src": "assets/items/valle-sagrado/galeria-01.jpg", "name": "Acceso" }, { "src": "assets/items/valle-sagrado/galeria-02.jpg", "name": "Riachuelo" }, { "src": "assets/items/valle-sagrado/galeria-03.jpg", "name": "Atardecer" }],
+        "pano": [{ "src": "assets/items/valle-sagrado/360-p2-centro.jpg", "name": "Centro del lote" }, { "src": "assets/items/valle-sagrado/360-p3-riachuelo.jpg", "name": "Riachuelo" }],
+        "drone": [{ "src": "assets/items/valle-sagrado/360-d1-dron-60m.jpg", "name": "Vista aérea 60 m" }, { "src": "assets/items/valle-sagrado/360-d2-dron-25m.jpg", "name": "Vista aérea acceso" }],
+        "plans": [{ "src": "assets/items/valle-sagrado/catastro.png", "name": "Plano catastral" }],
+        "tourId": "t-valle" } },
+    { "id": 2, "title": "Departamento Mirador", "type": "departamento", "op": "venta", "city": "Arequipa", "district": "Cayma", "lat": -16.3858, "lng": -71.5470, "price": 168000, "currency": "USD", "area": 110, "bedrooms": 3, "bathrooms": 2, "parking": 1, "floor": 9, "state": "estreno", "featured": true, "advisorId": "u-asesor2", "active": true, "createdAt": "2026-11-30",
+      "description": "Departamento de estreno en piso 9 con balcón y vista panorámica a la ciudad y los volcanes. Cocina abierta con isla, dormitorio principal con baño propio y acabados de primera. Recórrelo completo en 360°.",
+      "features": ["Balcón", "Cocina con isla", "Ascensor", "Gimnasio", "Áreas verdes", "Cochera"],
+      "media": { "cover": "assets/items/depa-mirador/cover.jpg",
+        "gallery": [{ "src": "assets/items/depa-mirador/galeria-01.jpg", "name": "Cocina" }, { "src": "assets/items/depa-mirador/galeria-02.jpg", "name": "Dormitorio" }, { "src": "assets/items/depa-mirador/galeria-03.jpg", "name": "Vista desde el balcón" }],
+        "pano": [{ "src": "assets/items/depa-mirador/360-p2-sala.jpg", "name": "Sala" }, { "src": "assets/items/depa-mirador/360-p5-balcon.jpg", "name": "Balcón" }],
+        "drone": [],
+        "plans": [{ "src": "assets/items/depa-mirador/plano.png", "name": "Plano de distribución" }, { "src": "assets/items/depa-mirador/plano-isometrico.png", "name": "Plano isométrico" }],
+        "tourId": "t-mirador" } },
+    { "id": 3, "title": "Departamento de estreno en Miraflores", "type": "departamento", "op": "alquiler", "city": "Lima", "district": "Miraflores", "lat": -12.1211, "lng": -77.0297, "price": 4500, "currency": "PEN", "area": 85, "bedrooms": 2, "bathrooms": 2, "parking": 1, "floor": 6, "state": "estreno", "advisorId": "u-asesor1", "active": true, "createdAt": "2026-11-25", "description": "A dos cuadras del malecón, con terraza y vista parcial al mar.", "features": ["Terraza", "Amoblado", "Pet friendly"] },
+    { "id": 4, "title": "Minidepartamento en Barranco", "type": "minidepartamento", "op": "alquiler", "city": "Lima", "district": "Barranco", "lat": -12.1490, "lng": -77.0211, "price": 1800, "currency": "PEN", "area": 38, "bedrooms": 1, "bathrooms": 1, "state": "usado", "advisorId": "u-asesor1", "active": true, "createdAt": "2026-11-20", "description": "Estudio luminoso en el corazón cultural de Barranco, cerca de galerías y cafés.", "features": ["Amoblado", "Internet incluido"] },
+    { "id": 5, "title": "Minidepartamento en el centro histórico", "type": "minidepartamento", "op": "anticresis", "termYears": 2, "city": "Cusco", "district": "Cercado", "lat": -13.5170, "lng": -71.9785, "price": 25000, "currency": "USD", "area": 42, "bedrooms": 1, "bathrooms": 1, "state": "usado", "advisorId": "u-asesor2", "active": true, "createdAt": "2026-11-18", "description": "En casona restaurada a pasos de la Plaza de Armas.", "features": ["Casona colonial", "Patio interior"] },
+    { "id": 6, "title": "Casa de sillar en Yanahuara", "type": "casa", "op": "venta", "city": "Arequipa", "district": "Yanahuara", "lat": -16.3880, "lng": -71.5440, "price": 245000, "currency": "USD", "area": 220, "bedrooms": 4, "bathrooms": 3, "parking": 2, "state": "usado", "advisorId": "u-asesor2", "active": true, "createdAt": "2026-11-15", "description": "Casa tradicional remodelada con vista al Misti y jardín interior.", "features": ["Jardín", "Terraza", "Vista al volcán"] },
+    { "id": 7, "title": "Casa con jardín en La Molina", "type": "casa", "op": "alquiler", "city": "Lima", "district": "La Molina", "lat": -12.0800, "lng": -76.9400, "price": 7500, "currency": "PEN", "area": 300, "bedrooms": 4, "bathrooms": 4, "parking": 2, "state": "usado", "advisorId": "u-asesor1", "active": true, "createdAt": "2026-11-12", "description": "Amplia casa en condominio con seguridad 24 h.", "features": ["Piscina", "Seguridad 24 h", "Parrilla"] },
+    { "id": 8, "title": "Terreno urbano en Cerro Colorado", "type": "terreno", "assetKey": "terreno-urbano", "op": "venta", "city": "Arequipa", "district": "Cerro Colorado", "lat": -16.3770, "lng": -71.5600, "price": 95000, "currency": "USD", "area": 300, "state": "preventa", "advisorId": "u-asesor2", "active": true, "createdAt": "2026-11-10", "description": "Lote cercado con servicios básicos, en zona de alta valorización.", "features": ["Agua y desagüe", "Luz", "Pista asfaltada"] },
+    { "id": 9, "title": "Terreno en Santiago de Surco", "type": "terreno", "assetKey": "terreno-urbano", "op": "venta", "city": "Lima", "district": "Surco", "lat": -12.1350, "lng": -76.9900, "price": 420000, "currency": "USD", "area": 450, "state": "usado", "advisorId": "u-asesor1", "active": true, "createdAt": "2026-11-08", "description": "Ideal para edificio multifamiliar; zonificación RDM.", "features": ["Zonificación RDM", "Esquina"] },
+    { "id": 10, "title": "Garage en San Isidro", "type": "garage", "op": "alquiler", "city": "Lima", "district": "San Isidro", "lat": -12.0970, "lng": -77.0360, "price": 450, "currency": "PEN", "area": 18, "state": "usado", "advisorId": "u-asesor1", "active": true, "createdAt": "2026-11-05", "description": "Garage cerrado con portón automático.", "features": ["Portón automático", "Toma eléctrica"] },
+    { "id": 11, "title": "Garage en Wanchaq", "type": "garage", "op": "venta", "city": "Cusco", "district": "Wanchaq", "lat": -13.5250, "lng": -71.9620, "price": 18000, "currency": "USD", "area": 20, "state": "usado", "advisorId": "u-asesor2", "active": true, "createdAt": "2026-11-03", "description": "Garage independiente con acceso directo a la avenida.", "features": ["Acceso directo"] },
+    { "id": 12, "title": "Cochera en edificio de Miraflores", "type": "cochera", "op": "venta", "city": "Lima", "district": "Miraflores", "lat": -12.1190, "lng": -77.0330, "price": 22000, "currency": "USD", "area": 12.5, "state": "estreno", "advisorId": "u-asesor1", "active": true, "createdAt": "2026-11-01", "description": "Estacionamiento en sótano 1 con independización.", "features": ["Sótano 1", "Independizada"] },
+    { "id": 13, "title": "Cochera en el centro de Arequipa", "type": "cochera", "op": "alquiler", "city": "Arequipa", "district": "Cercado", "lat": -16.3988, "lng": -71.5369, "price": 250, "currency": "PEN", "area": 12, "state": "usado", "advisorId": "u-asesor2", "active": true, "createdAt": "2026-10-29", "description": "Cochera techada a una cuadra de la plaza.", "features": ["Techada", "Vigilancia"] },
+    { "id": 14, "title": "Salón de eventos en San Sebastián", "type": "salon", "op": "alquiler", "city": "Cusco", "district": "San Sebastián", "lat": -13.5310, "lng": -71.9390, "price": 3500, "currency": "PEN", "area": 400, "bathrooms": 4, "state": "usado", "advisorId": "u-asesor2", "active": true, "createdAt": "2026-10-27", "description": "Capacidad para 300 personas, con cocina y terraza.", "features": ["300 personas", "Cocina industrial", "Escenario"] },
+    { "id": 15, "title": "Salón de eventos en Sachaca", "type": "salon", "op": "venta", "city": "Arequipa", "district": "Sachaca", "lat": -16.4230, "lng": -71.5650, "price": 380000, "currency": "USD", "area": 900, "bathrooms": 6, "parking": 20, "state": "usado", "advisorId": "u-asesor2", "active": true, "createdAt": "2026-10-25", "description": "Local campestre con jardines y estacionamiento propio.", "features": ["Jardines", "Estacionamiento 20 autos"] },
+    { "id": 16, "title": "Local comercial en Av. Larco", "type": "local", "op": "alquiler", "city": "Lima", "district": "Miraflores", "lat": -12.1250, "lng": -77.0300, "price": 3200, "currency": "USD", "area": 80, "bathrooms": 1, "state": "usado", "advisorId": "u-asesor1", "active": true, "createdAt": "2026-10-22", "description": "Vitrina a una de las avenidas más transitadas de Lima.", "features": ["Alto tránsito", "Vitrina amplia"] },
+    { "id": 17, "title": "Local comercial en calle Mercaderes", "type": "local", "op": "anticresis", "termYears": 3, "city": "Arequipa", "district": "Cercado", "lat": -16.3995, "lng": -71.5345, "price": 60000, "currency": "USD", "area": 65, "bathrooms": 1, "state": "usado", "advisorId": "u-asesor2", "active": true, "createdAt": "2026-10-20", "description": "En la principal calle comercial peatonal.", "features": ["Calle peatonal", "Depósito"] },
+    { "id": 18, "title": "Local en Av. El Sol", "type": "local", "op": "venta", "city": "Cusco", "district": "Cercado", "lat": -13.5200, "lng": -71.9750, "price": 290000, "currency": "USD", "area": 120, "bathrooms": 2, "state": "usado", "advisorId": "u-asesor2", "active": true, "createdAt": "2026-10-18", "description": "Esquina privilegiada con alto flujo turístico.", "features": ["Esquina", "Flujo turístico"] },
+    { "id": 19, "title": "Oficina corporativa en San Isidro", "type": "oficina", "op": "alquiler", "city": "Lima", "district": "San Isidro", "lat": -12.0950, "lng": -77.0300, "price": 2400, "currency": "USD", "area": 140, "bathrooms": 2, "parking": 2, "floor": 12, "state": "estreno", "advisorId": "u-asesor1", "active": true, "createdAt": "2026-10-15", "description": "Planta libre en edificio clase A con certificación LEED.", "features": ["Clase A", "LEED", "Aire acondicionado"] },
+    { "id": 20, "title": "Oficina en Umacollo", "type": "oficina", "op": "venta", "city": "Arequipa", "district": "Yanahuara", "lat": -16.3950, "lng": -71.5480, "price": 135000, "currency": "USD", "area": 95, "bathrooms": 1, "parking": 1, "floor": 5, "state": "en planos", "advisorId": "u-asesor2", "active": true, "createdAt": "2026-10-12", "description": "Proyecto en planos con entrega 2027.", "features": ["Entrega 2027", "Sala de reuniones común"] },
+    { "id": 21, "title": "Depósito industrial en Lurín", "type": "deposito", "op": "alquiler", "city": "Lima", "district": "Lurín", "lat": -12.2740, "lng": -76.8700, "price": 9000, "currency": "PEN", "area": 800, "bathrooms": 2, "state": "usado", "advisorId": "u-asesor1", "active": true, "createdAt": "2026-10-10", "description": "Altura libre de 9 m y patio de maniobras.", "features": ["Altura 9 m", "Patio de maniobras"] },
+    { "id": 22, "title": "Depósito en Santiago", "type": "deposito", "op": "venta", "city": "Cusco", "district": "Santiago", "lat": -13.5300, "lng": -71.9850, "price": 110000, "currency": "USD", "area": 350, "state": "usado", "advisorId": "u-asesor2", "active": false, "createdAt": "2026-10-08", "description": "Almacén con oficina administrativa (desactivado en la demo).", "features": ["Oficina", "Portón enrollable"] },
+    { "id": 23, "title": "Departamento familiar en Wanchaq", "type": "departamento", "op": "anticresis", "termYears": 2, "city": "Cusco", "district": "Wanchaq", "lat": -13.5270, "lng": -71.9600, "price": 40000, "currency": "USD", "area": 95, "bedrooms": 3, "bathrooms": 2, "floor": 3, "state": "usado", "advisorId": "u-asesor2", "active": true, "createdAt": "2026-10-05", "description": "Cerca de colegios, mercados y centros comerciales.", "features": ["Cerca de colegios", "Lavandería"] },
+    { "id": 24, "title": "Terreno campestre en Characato", "type": "terreno", "assetKey": "terreno-campestre", "op": "venta", "city": "Arequipa", "district": "Characato", "lat": -16.4700, "lng": -71.4900, "price": 75000, "currency": "USD", "area": 1200, "state": "preventa", "advisorId": "u-asesor2", "active": true, "createdAt": "2026-10-02", "description": "Clima privilegiado en la campiña arequipeña.", "features": ["Campiña", "Agua de riego"] }
+  ],
+  "leads": [
+    { "id": "l-1", "itemId": 1, "name": "Carla Rojas", "phone": "987654321", "message": "¿Se puede visitar este fin de semana?", "status": "nuevo", "createdAt": "2026-12-04T15:20:00" },
+    { "id": "l-2", "itemId": 2, "name": "Jorge Salas", "phone": "912345678", "message": "¿Aceptan crédito hipotecario?", "status": "contactado", "createdAt": "2026-12-03T10:05:00" }
+  ]
+}

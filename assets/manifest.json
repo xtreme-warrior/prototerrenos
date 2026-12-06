@@ -1,0 +1,335 @@
+{
+    "generated":  "2026-12-06T13:15:33",
+    "files":  {
+                  "assets/items/depa-mirador/360-p6-dormitorio.jpg":  {
+                                                                          "sm":  false,
+                                                                          "w":  4096,
+                                                                          "h":  2048
+                                                                      },
+                  "assets/items/valle-sagrado/360-p4-oeste.jpg":  {
+                                                                      "sm":  false,
+                                                                      "w":  4096,
+                                                                      "h":  2048
+                                                                  },
+                  "assets/types/galeria/garage-02.jpg":  {
+                                                             "sm":  true,
+                                                             "w":  1800,
+                                                             "h":  1200
+                                                         },
+                  "assets/types/galeria/terreno-urbano-01.jpg":  {
+                                                                     "sm":  true,
+                                                                     "w":  1800,
+                                                                     "h":  1200
+                                                                 },
+                  "assets/items/valle-sagrado/360-d1-dron-60m.jpg":  {
+                                                                         "sm":  false,
+                                                                         "w":  4096,
+                                                                         "h":  2048
+                                                                     },
+                  "assets/types/galeria/oficina-01.jpg":  {
+                                                              "sm":  true,
+                                                              "w":  1800,
+                                                              "h":  1200
+                                                          },
+                  "assets/items/depa-mirador/360-p1-hall.jpg":  {
+                                                                    "sm":  false,
+                                                                    "w":  4096,
+                                                                    "h":  2048
+                                                                },
+                  "assets/items/valle-sagrado/galeria-03.jpg":  {
+                                                                    "sm":  true,
+                                                                    "w":  1800,
+                                                                    "h":  1200
+                                                                },
+                  "assets/items/valle-sagrado/360-p2-centro.jpg":  {
+                                                                       "sm":  false,
+                                                                       "w":  4096,
+                                                                       "h":  2048
+                                                                   },
+                  "assets/items/valle-sagrado/360-p3-riachuelo.jpg":  {
+                                                                          "sm":  false,
+                                                                          "w":  4096,
+                                                                          "h":  2048
+                                                                      },
+                  "assets/types/departamento.jpg":  {
+                                                        "sm":  true,
+                                                        "w":  1600,
+                                                        "h":  1000
+                                                    },
+                  "assets/types/galeria/departamento-02.jpg":  {
+                                                                   "sm":  true,
+                                                                   "w":  1800,
+                                                                   "h":  1200
+                                                               },
+                  "assets/items/depa-mirador/cover.jpg":  {
+                                                              "sm":  true,
+                                                              "w":  1600,
+                                                              "h":  1000
+                                                          },
+                  "assets/items/depa-mirador/galeria-03.jpg":  {
+                                                                   "sm":  true,
+                                                                   "w":  1800,
+                                                                   "h":  1200
+                                                               },
+                  "assets/types/galeria/salon-eventos-02.jpg":  {
+                                                                    "sm":  true,
+                                                                    "w":  1800,
+                                                                    "h":  1200
+                                                                },
+                  "assets/types/360/salon-eventos.jpg":  {
+                                                             "sm":  false,
+                                                             "w":  4096,
+                                                             "h":  2048
+                                                         },
+                  "assets/items/depa-mirador/galeria-02.jpg":  {
+                                                                   "sm":  true,
+                                                                   "w":  1800,
+                                                                   "h":  1200
+                                                               },
+                  "assets/items/depa-mirador/360-p5-balcon.jpg":  {
+                                                                      "sm":  false,
+                                                                      "w":  4096,
+                                                                      "h":  2048
+                                                                  },
+                  "assets/types/cochera.jpg":  {
+                                                   "sm":  true,
+                                                   "w":  1600,
+                                                   "h":  1000
+                                               },
+                  "assets/types/360/oficina.jpg":  {
+                                                       "sm":  false,
+                                                       "w":  4096,
+                                                       "h":  2048
+                                                   },
+                  "assets/types/deposito.jpg":  {
+                                                    "sm":  true,
+                                                    "w":  1600,
+                                                    "h":  1000
+                                                },
+                  "assets/types/galeria/garage-01.jpg":  {
+                                                             "sm":  true,
+                                                             "w":  1800,
+                                                             "h":  1200
+                                                         },
+                  "assets/items/depa-mirador/360-p7-bano.jpg":  {
+                                                                    "sm":  false,
+                                                                    "w":  4096,
+                                                                    "h":  2048
+                                                                },
+                  "assets/items/depa-mirador/360-p4-cocina.jpg":  {
+                                                                      "sm":  false,
+                                                                      "w":  4096,
+                                                                      "h":  2048
+                                                                  },
+                  "assets/types/galeria/terreno-urbano-02.jpg":  {
+                                                                     "sm":  true,
+                                                                     "w":  1800,
+                                                                     "h":  1200
+                                                                 },
+                  "assets/types/galeria/terreno-campestre-03.jpg":  {
+                                                                        "sm":  true,
+                                                                        "w":  1800,
+                                                                        "h":  1200
+                                                                    },
+                  "assets/brand/hero-mobile.jpg":  {
+                                                       "sm":  false,
+                                                       "w":  1080,
+                                                       "h":  1920
+                                                   },
+                  "assets/types/galeria/oficina-03.jpg":  {
+                                                              "sm":  true,
+                                                              "w":  1800,
+                                                              "h":  1200
+                                                          },
+                  "assets/types/oficina.jpg":  {
+                                                   "sm":  true,
+                                                   "w":  1600,
+                                                   "h":  1000
+                                               },
+                  "assets/types/galeria/casa-01.jpg":  {
+                                                           "sm":  true,
+                                                           "w":  1800,
+                                                           "h":  1200
+                                                       },
+                  "assets/types/galeria/garage-03.jpg":  {
+                                                             "sm":  true,
+                                                             "w":  1800,
+                                                             "h":  1200
+                                                         },
+                  "assets/types/galeria/oficina-02.jpg":  {
+                                                              "sm":  true,
+                                                              "w":  1800,
+                                                              "h":  1200
+                                                          },
+                  "assets/items/valle-sagrado/cover.jpg":  {
+                                                               "sm":  true,
+                                                               "w":  1600,
+                                                               "h":  1000
+                                                           },
+                  "assets/types/galeria/local-comercial-02.jpg":  {
+                                                                      "sm":  true,
+                                                                      "w":  1800,
+                                                                      "h":  1200
+                                                                  },
+                  "assets/types/galeria/casa-03.jpg":  {
+                                                           "sm":  true,
+                                                           "w":  1800,
+                                                           "h":  1200
+                                                       },
+                  "assets/types/galeria/salon-eventos-01.jpg":  {
+                                                                    "sm":  true,
+                                                                    "w":  1800,
+                                                                    "h":  1200
+                                                                },
+                  "assets/types/galeria/salon-eventos-03.jpg":  {
+                                                                    "sm":  true,
+                                                                    "w":  1800,
+                                                                    "h":  1200
+                                                                },
+                  "assets/types/galeria/local-comercial-03.jpg":  {
+                                                                      "sm":  true,
+                                                                      "w":  1800,
+                                                                      "h":  1200
+                                                                  },
+                  "assets/types/local-comercial.jpg":  {
+                                                           "sm":  true,
+                                                           "w":  1600,
+                                                           "h":  1000
+                                                       },
+                  "assets/items/valle-sagrado/360-p1-entrada.jpg":  {
+                                                                        "sm":  false,
+                                                                        "w":  4096,
+                                                                        "h":  2048
+                                                                    },
+                  "assets/types/galeria/minidepartamento-03.jpg":  {
+                                                                       "sm":  true,
+                                                                       "w":  1800,
+                                                                       "h":  1200
+                                                                   },
+                  "assets/types/galeria/casa-02.jpg":  {
+                                                           "sm":  true,
+                                                           "w":  1800,
+                                                           "h":  1200
+                                                       },
+                  "assets/types/salon-eventos.jpg":  {
+                                                         "sm":  true,
+                                                         "w":  1600,
+                                                         "h":  1000
+                                                     },
+                  "assets/brand/og-share.jpg":  {
+                                                    "sm":  false,
+                                                    "w":  1200,
+                                                    "h":  630
+                                                },
+                  "assets/items/valle-sagrado/galeria-02.jpg":  {
+                                                                    "sm":  true,
+                                                                    "w":  1800,
+                                                                    "h":  1200
+                                                                },
+                  "assets/types/galeria/terreno-campestre-01.jpg":  {
+                                                                        "sm":  true,
+                                                                        "w":  1800,
+                                                                        "h":  1200
+                                                                    },
+                  "assets/brand/hero-desktop.jpg":  {
+                                                        "sm":  false,
+                                                        "w":  2560,
+                                                        "h":  1440
+                                                    },
+                  "assets/items/depa-mirador/360-p2-sala.jpg":  {
+                                                                    "sm":  false,
+                                                                    "w":  4096,
+                                                                    "h":  2048
+                                                                },
+                  "assets/types/galeria/departamento-01.jpg":  {
+                                                                   "sm":  true,
+                                                                   "w":  1800,
+                                                                   "h":  1200
+                                                               },
+                  "assets/types/galeria/local-comercial-01.jpg":  {
+                                                                      "sm":  true,
+                                                                      "w":  1800,
+                                                                      "h":  1200
+                                                                  },
+                  "assets/types/terreno-campestre.jpg":  {
+                                                             "sm":  true,
+                                                             "w":  1600,
+                                                             "h":  1000
+                                                         },
+                  "assets/items/depa-mirador/360-p3-comedor.jpg":  {
+                                                                       "sm":  false,
+                                                                       "w":  4096,
+                                                                       "h":  2048
+                                                                   },
+                  "assets/types/garage.jpg":  {
+                                                  "sm":  true,
+                                                  "w":  1600,
+                                                  "h":  1000
+                                              },
+                  "assets/types/galeria/terreno-campestre-02.jpg":  {
+                                                                        "sm":  true,
+                                                                        "w":  1800,
+                                                                        "h":  1200
+                                                                    },
+                  "assets/types/terreno-urbano.jpg":  {
+                                                          "sm":  true,
+                                                          "w":  1600,
+                                                          "h":  1000
+                                                      },
+                  "assets/items/depa-mirador/galeria-01.jpg":  {
+                                                                   "sm":  true,
+                                                                   "w":  1800,
+                                                                   "h":  1200
+                                                               },
+                  "assets/types/galeria/departamento-03.jpg":  {
+                                                                   "sm":  true,
+                                                                   "w":  1800,
+                                                                   "h":  1200
+                                                               },
+                  "assets/types/360/terreno-urbano-dron.jpg":  {
+                                                                   "sm":  false,
+                                                                   "w":  4096,
+                                                                   "h":  2048
+                                                               },
+                  "assets/types/galeria/minidepartamento-02.jpg":  {
+                                                                       "sm":  true,
+                                                                       "w":  1800,
+                                                                       "h":  1200
+                                                                   },
+                  "assets/types/minidepartamento.jpg":  {
+                                                            "sm":  true,
+                                                            "w":  1600,
+                                                            "h":  1000
+                                                        },
+                  "assets/types/360/local-comercial.jpg":  {
+                                                               "sm":  false,
+                                                               "w":  4096,
+                                                               "h":  2048
+                                                           },
+                  "assets/types/galeria/minidepartamento-01.jpg":  {
+                                                                       "sm":  true,
+                                                                       "w":  1800,
+                                                                       "h":  1200
+                                                                   },
+                  "assets/types/casa.jpg":  {
+                                                "sm":  true,
+                                                "w":  1600,
+                                                "h":  1000
+                                            },
+                  "assets/items/valle-sagrado/galeria-01.jpg":  {
+                                                                    "sm":  true,
+                                                                    "w":  1800,
+                                                                    "h":  1200
+                                                                },
+                  "assets/items/valle-sagrado/360-d2-dron-25m.jpg":  {
+                                                                         "sm":  false,
+                                                                         "w":  4096,
+                                                                         "h":  2048
+                                                                     },
+                  "assets/types/galeria/terreno-urbano-03.jpg":  {
+                                                                     "sm":  true,
+                                                                     "w":  1800,
+                                                                     "h":  1200
+                                                                 }
+              }
+}
